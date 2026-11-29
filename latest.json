@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.5",
+    "version":  "1.23.6",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "1F5345B0CC0EEFBB5978644056A8EB4F7021A453569EECE76173F7EAFE61E34E",
-    "size":  79421047,
-    "notes":  "Защита усилена: запутывание логики (control-flow). На скорость и антивирусы не влияет",
-    "date":  "2026-11-28T13:43:04Z",
+    "sha256":  "092078120D9D3432E480F01CDC509A915D17518855916881A6F58BB0E027C596",
+    "size":  79421737,
+    "notes":  "Discord Rich Presence теперь встроен — работает без настройки и показывает «Играет в DOGYSTILE». Настраивать App ID больше не нужно.",
+    "date":  "2026-11-29T10:31:19Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
