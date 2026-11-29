@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.7",
+    "version":  "1.23.8",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "62A18420EAF2801410986D6227AD4A90274631D95928CADDF0C446157D2E770A",
-    "size":  79422429,
-    "notes":  "Discord-статус «Играет в DOGYSTILE» теперь показывается сразу, пока открыт лаунчер, а не только в игре.",
-    "date":  "2026-11-29T10:43:59Z",
+    "sha256":  "288A119B7D722168DF869E7F0F59F2CAC28C63995C7F78CE0E66EF3918F3315A",
+    "size":  79421523,
+    "notes":  "Discord-статус теперь одинаковый у всех — убрали настройку своего текста.",
+    "date":  "2026-11-29T10:51:53Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
