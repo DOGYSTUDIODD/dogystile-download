@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.11",
+    "version":  "1.23.12",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "EA507666DC1E857D0D626A9F61361DC4F4DB769ADF847D4A2F00F265B6C0BA10",
-    "size":  79426088,
-    "notes":  "Исправлено: английский интерфейс (остатки русского, итоги), светлая тема (кнопки), ложный возврат при обычном закрытии Roblox, FPS-флаг по умолчанию выключен. Добавлены стили Glass, Windows XP, Mac и свой theme.css.",
-    "date":  "2026-11-30T10:39:13Z",
+    "sha256":  "F964B2F53FC761DEE51026B95CE0B2BB8736FA8897A0586A9A4CF055FA05D9DD",
+    "size":  79426880,
+    "notes":  "Английский интерфейс: переведены оставшиеся тексты, кнопки и статус Discord (Game page, Join, In a server и др.).",
+    "date":  "2026-11-30T10:44:07Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
