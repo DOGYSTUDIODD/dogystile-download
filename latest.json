@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.10",
+    "version":  "1.23.11",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "5C5108E7AF2BB8154C2C85C940595181CCCA3A12AB5FEF93BBEB1F23891D9963",
-    "size":  79423552,
-    "notes":  "Возврат после вылета теперь выключен на новой установке. Если включён, после вылета появляется окно: «Перезапустить» или «Закрыть» (RU и EN).",
-    "date":  "2026-11-30T10:33:23Z",
+    "sha256":  "EA507666DC1E857D0D626A9F61361DC4F4DB769ADF847D4A2F00F265B6C0BA10",
+    "size":  79426088,
+    "notes":  "Исправлено: английский интерфейс (остатки русского, итоги), светлая тема (кнопки), ложный возврат при обычном закрытии Roblox, FPS-флаг по умолчанию выключен. Добавлены стили Glass, Windows XP, Mac и свой theme.css.",
+    "date":  "2026-11-30T10:39:13Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
