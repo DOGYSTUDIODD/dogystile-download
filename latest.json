@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.16",
+    "version":  "1.23.17",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "FF1A89B653956C1ED8385D2632883D85846703A0F7121337A14EEDFE7B700D80",
-    "size":  79430156,
-    "notes":  "Добавлена своя тема прямо из настроек: кнопка «Выбрать файл» загружает theme.css, кнопка «Убрать» возвращает обычный стиль. Доступно и без ключа.",
-    "date":  "2026-11-30T12:02:37Z",
+    "sha256":  "86F41BBB5E8E6EC716FE0C675C893600119D4359A5ED8C85053F1CFF53677A14",
+    "size":  79435666,
+    "notes":  "Редактор темы прямо в приложении: Настройки → Внешний вид → «Редактор темы» — пишете CSS, видите изменения сразу, вкладка «Справка» объясняет все переменные с примерами.",
+    "date":  "2026-11-30T12:14:59Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
