@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.15",
+    "version":  "1.23.16",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "3A245D1F706E1D33D30C731D429141F8174C2B29A8DAEAFFF2BDC89393EE0EEB",
-    "size":  79430485,
-    "notes":  "Стили Glass/Windows XP/Mac переделаны (толще, настоящий вид вместо лёгкого тонирования). У оверлея клавиатуры и мыши убран фон-плашка, видны только сами клавиши и мышь.",
-    "date":  "2026-11-30T11:40:17Z",
+    "sha256":  "FF1A89B653956C1ED8385D2632883D85846703A0F7121337A14EEDFE7B700D80",
+    "size":  79430156,
+    "notes":  "Добавлена своя тема прямо из настроек: кнопка «Выбрать файл» загружает theme.css, кнопка «Убрать» возвращает обычный стиль. Доступно и без ключа.",
+    "date":  "2026-11-30T12:02:37Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
