@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.22",
+    "version":  "1.23.23",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "316EA170B0EBC4270BD42CF4D446BCE66F3D9CDBAA5EB37DED47B6B6F890B1F2",
-    "size":  79440015,
-    "notes":  "Вернули прошлую форму мыши (пилюля) в оверлее клавиш.",
-    "date":  "2026-11-30T18:10:36Z",
+    "sha256":  "5F493C2500C9A5F111447B8BC37ACA58ABFF71966218767F6E924564A8062B4C",
+    "size":  79441740,
+    "notes":  "Починен кружок движения мыши: он читал позицию курсора, которую большинство игр Roblox блокируют/центрируют для прицеливания, поэтому ничего не показывал. Теперь берёт настоящее смещение мыши (как в самой игре), независимо от того, двигается ли курсор на экране.",
+    "date":  "2026-11-30T18:32:14Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
