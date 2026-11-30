@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.21",
+    "version":  "1.23.22",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "E7DE7C22C36F830DC46EC00F378156921D52DB2A043F60CD183117FC3DFDE363",
-    "size":  79442493,
-    "notes":  "Мышь в оверлее перерисована в форме настоящей мышки (не плоский прямоугольник). Звук уведомлений теперь мягкий свой, а не резкий системный Windows — в том числе при сохранении клипа (Ctrl+Alt+K). Клипы: разовый сбой захвата больше не ломает запись до перезапуска.",
-    "date":  "2026-11-30T16:03:55Z",
+    "sha256":  "316EA170B0EBC4270BD42CF4D446BCE66F3D9CDBAA5EB37DED47B6B6F890B1F2",
+    "size":  79440015,
+    "notes":  "Вернули прошлую форму мыши (пилюля) в оверлее клавиш.",
+    "date":  "2026-11-30T18:10:36Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
