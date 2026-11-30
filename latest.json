@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.14",
+    "version":  "1.23.15",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "5965EC1CEADDE5CB6D33B9ED39FD5494B844A74331AAC650FF1C32C106BD0487",
-    "size":  79427382,
-    "notes":  "В оверлее мыши появился круг движения: точка в центре мыши сдвигается туда, куда двигается мышь, и возвращается в центр.",
-    "date":  "2026-11-30T10:57:41Z",
+    "sha256":  "3A245D1F706E1D33D30C731D429141F8174C2B29A8DAEAFFF2BDC89393EE0EEB",
+    "size":  79430485,
+    "notes":  "Стили Glass/Windows XP/Mac переделаны (толще, настоящий вид вместо лёгкого тонирования). У оверлея клавиатуры и мыши убран фон-плашка, видны только сами клавиши и мышь.",
+    "date":  "2026-11-30T11:40:17Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
