@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.12",
+    "version":  "1.23.13",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "F964B2F53FC761DEE51026B95CE0B2BB8736FA8897A0586A9A4CF055FA05D9DD",
-    "size":  79426880,
-    "notes":  "Английский интерфейс: переведены оставшиеся тексты, кнопки и статус Discord (Game page, Join, In a server и др.).",
-    "date":  "2026-11-30T10:44:07Z",
+    "sha256":  "3FA2BE0B4CA5E38444210C28135F72164656E20B11F8AAC530721EF60808519A",
+    "size":  79427130,
+    "notes":  "Оверлей клавиатуры и мыши переделан: CTRL W ALT / A S D / SPACE и мышь с кнопками L, R, колесом, 3 и 4. Подсветка нажатий в реальном времени. Старые раскладки убраны. В Утилитах и Настройках подразделы выкатываются под вкладкой.",
+    "date":  "2026-11-30T10:52:23Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
