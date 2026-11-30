@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.9",
+    "version":  "1.23.10",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "0AC6462C0BBE92B62B6287791DEC5494826E2B57FBBBBBC24EF0AF86DC028946",
-    "size":  79421198,
-    "notes":  "В Discord-статусе большая картинка теперь логотип DOGYSTILE, а иконка игры — маленьким значком.",
-    "date":  "2026-11-29T11:00:17Z",
+    "sha256":  "5C5108E7AF2BB8154C2C85C940595181CCCA3A12AB5FEF93BBEB1F23891D9963",
+    "size":  79423552,
+    "notes":  "Возврат после вылета теперь выключен на новой установке. Если включён, после вылета появляется окно: «Перезапустить» или «Закрыть» (RU и EN).",
+    "date":  "2026-11-30T10:33:23Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
