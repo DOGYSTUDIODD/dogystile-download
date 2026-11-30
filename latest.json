@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.13",
+    "version":  "1.23.14",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "3FA2BE0B4CA5E38444210C28135F72164656E20B11F8AAC530721EF60808519A",
-    "size":  79427130,
-    "notes":  "Оверлей клавиатуры и мыши переделан: CTRL W ALT / A S D / SPACE и мышь с кнопками L, R, колесом, 3 и 4. Подсветка нажатий в реальном времени. Старые раскладки убраны. В Утилитах и Настройках подразделы выкатываются под вкладкой.",
-    "date":  "2026-11-30T10:52:23Z",
+    "sha256":  "5965EC1CEADDE5CB6D33B9ED39FD5494B844A74331AAC650FF1C32C106BD0487",
+    "size":  79427382,
+    "notes":  "В оверлее мыши появился круг движения: точка в центре мыши сдвигается туда, куда двигается мышь, и возвращается в центр.",
+    "date":  "2026-11-30T10:57:41Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
