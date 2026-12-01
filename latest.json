@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.23",
+    "version":  "1.23.24",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "5F493C2500C9A5F111447B8BC37ACA58ABFF71966218767F6E924564A8062B4C",
-    "size":  79441740,
-    "notes":  "Починен кружок движения мыши: он читал позицию курсора, которую большинство игр Roblox блокируют/центрируют для прицеливания, поэтому ничего не показывал. Теперь берёт настоящее смещение мыши (как в самой игре), независимо от того, двигается ли курсор на экране.",
-    "date":  "2026-11-30T18:32:14Z",
+    "sha256":  "6F447282675085431BE6DDBE554DFAC2801529C9162FF2980A4B7C4D7325B170",
+    "size":  79442809,
+    "notes":  "Стиль Glass переделан по системе Liquid Glass: слоистое стекло, блик по краю, блик за курсором на карточках, плотнее шапка, режимы доступности. Стили Windows XP и Mac не менялись.",
+    "date":  "2026-12-01T14:36:54Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
