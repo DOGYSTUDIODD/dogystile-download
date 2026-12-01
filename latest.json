@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.25",
+    "version":  "1.23.26",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "C2247526E9A7700DE860F050D9F82870A021856AC5EC4353A9A37B59DF2110C8",
-    "size":  79442473,
-    "notes":  "Стиль Glass упрощён: убрал бегающий блик и лишние слои, оставил спокойное матовое стекло (размытие, лёгкая подложка, тонкий блик сверху).",
-    "date":  "2026-12-01T16:43:22Z",
+    "sha256":  "B55085E2C344EF4CC98980A10DFA3ED858657D3F20B8CE87E1D19F9CEB0DB408",
+    "size":  79443335,
+    "notes":  "Английский режим: перевёл оставшиеся русские тексты — уведомления об ошибках модов, каталога, звука, меню в трее (Играть/Открыть/Выйти), подсказки заметок игрока и надпись таймера события.",
+    "date":  "2026-12-01T16:52:00Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
