@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.26",
+    "version":  "1.23.27",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "B55085E2C344EF4CC98980A10DFA3ED858657D3F20B8CE87E1D19F9CEB0DB408",
-    "size":  79443335,
-    "notes":  "Английский режим: перевёл оставшиеся русские тексты — уведомления об ошибках модов, каталога, звука, меню в трее (Играть/Открыть/Выйти), подсказки заметок игрока и надпись таймера события.",
-    "date":  "2026-12-01T16:52:00Z",
+    "sha256":  "17A1C1086B84FF1082501D9CF30A2EF41CC7C3169B10DBB7A9DAA043A6664219",
+    "size":  79443451,
+    "notes":  "Стиль Glass переделан заново по инструкции (Liquid Glass): карточки получили правильный блик по краю (почищен синтаксис CSS-маски), кнопки и вкладка-индикатор — свой блик за курсором. На карточках блика нет специально, чтобы не было аляповато.",
+    "date":  "2026-12-01T18:16:20Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
