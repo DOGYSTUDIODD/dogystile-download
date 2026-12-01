@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.27",
+    "version":  "1.23.28",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "17A1C1086B84FF1082501D9CF30A2EF41CC7C3169B10DBB7A9DAA043A6664219",
-    "size":  79443451,
-    "notes":  "Стиль Glass переделан заново по инструкции (Liquid Glass): карточки получили правильный блик по краю (почищен синтаксис CSS-маски), кнопки и вкладка-индикатор — свой блик за курсором. На карточках блика нет специально, чтобы не было аляповато.",
-    "date":  "2026-12-01T18:16:20Z",
+    "sha256":  "F888E50408D3E92015A1DFE1F1E907C9189E7CCC8A223A4B1AD878747344D08E",
+    "size":  79475145,
+    "notes":  "DOGY BOOST теперь показывает настоящий логотип DOGYSTILE в боковой панели вместо буквы D.",
+    "date":  "2026-12-01T19:29:11Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
