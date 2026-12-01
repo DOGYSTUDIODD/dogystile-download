@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.24",
+    "version":  "1.23.25",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "6F447282675085431BE6DDBE554DFAC2801529C9162FF2980A4B7C4D7325B170",
-    "size":  79442809,
-    "notes":  "Стиль Glass переделан по системе Liquid Glass: слоистое стекло, блик по краю, блик за курсором на карточках, плотнее шапка, режимы доступности. Стили Windows XP и Mac не менялись.",
-    "date":  "2026-12-01T14:36:54Z",
+    "sha256":  "C2247526E9A7700DE860F050D9F82870A021856AC5EC4353A9A37B59DF2110C8",
+    "size":  79442473,
+    "notes":  "Стиль Glass упрощён: убрал бегающий блик и лишние слои, оставил спокойное матовое стекло (размытие, лёгкая подложка, тонкий блик сверху).",
+    "date":  "2026-12-01T16:43:22Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
