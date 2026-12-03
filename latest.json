@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.28",
+    "version":  "1.23.29",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "F888E50408D3E92015A1DFE1F1E907C9189E7CCC8A223A4B1AD878747344D08E",
-    "size":  79475145,
-    "notes":  "DOGY BOOST теперь показывает настоящий логотип DOGYSTILE в боковой панели вместо буквы D.",
-    "date":  "2026-12-01T19:29:11Z",
+    "sha256":  "C22361FA5775E171E5B513366488DD8DC731D3141BD93A8D8DF29A8D5A9CA483",
+    "size":  79551849,
+    "notes":  "Исправления и улучшения",
+    "date":  "2026-12-03T10:27:49Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
