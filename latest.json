@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.29",
+    "version":  "1.23.30",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "C22361FA5775E171E5B513366488DD8DC731D3141BD93A8D8DF29A8D5A9CA483",
-    "size":  79551849,
+    "sha256":  "D6A729C8D1369F1A25A25A1E807D1638F6BBEE4F21CF1970AA50C1C8E565E2CE",
+    "size":  79587921,
     "notes":  "Исправления и улучшения",
-    "date":  "2026-12-03T10:27:49Z",
+    "date":  "2026-12-03T15:35:21Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
