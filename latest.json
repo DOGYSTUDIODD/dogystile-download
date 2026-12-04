@@ -1,9 +1,9 @@
 {
-    "version":  "1.23.31",
+    "version":  "1.23.32",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "CE44C971FA7D69CB9C23DDC110D87DB6D99D22C6C04F8B09157F2EDEDE43F89B",
-    "size":  79595327,
-    "notes":  "Боковое меню: убран блок статусов, DOGY BOOST внизу. Исправления и улучшения",
-    "date":  "2026-12-04T19:03:57Z",
+    "sha256":  "6B75ED8E07E13137640937CBB9F915B45058CEF2048D0BBE6EFCBFD05C2A88C1",
+    "size":  79592391,
+    "notes":  "Аватар в свёрнутом меню по центру. Исправления и улучшения",
+    "date":  "2026-12-04T19:56:08Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
