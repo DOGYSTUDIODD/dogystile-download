@@ -1,9 +1,9 @@
 {
-    "version":  "1.24.1",
+    "version":  "1.24.2",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "9A4AF0CFC7AB2EC3B70E8BD8A3B7BB076488D64C3B070D2020206847A622251A",
-    "size":  79648157,
-    "notes":  "Новые виджеты оверлея появились в списке на вкладке «3D оверлей».",
-    "date":  "2026-12-07T07:31:17Z",
+    "sha256":  "9ADE71EC21F2D4FA46A94B7385BCFAE4236629ABF651F6862F0CAA7F10635B2B",
+    "size":  79648038,
+    "notes":  "Вкладка «3D оверлей»: быстрые наборы виджетов (Минимум, Игра, Стрим, Всё), настройки вида перенесены под превью, подсказка с горячими клавишами.",
+    "date":  "2026-12-07T07:43:01Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
