@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.0",
+    "version":  "1.26.0",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "C276AA9FCA16E29F7A1609EA6813910F196124B842A40D1CF85FB219234BAC2A",
-    "size":  79707137,
-    "notes":  "Клипы 2.0: метки в клипе (Ctrl+Alt+M), склейка клипов, GIF, замедление, музыка, текст и обложка, голос отдельной дорожкой. Скриншоты: обрезка и стрелки, без оверлея, ×2. Прицел: при ПКМ, динамический, анимация, радуга, библиотека прицелов игроков. Шпаргалка поверх игры (Ctrl+Alt+H), анимации виджетов, код раскладки оверлея, наборы .dogy двойным кликом, поиск на двух языках, «Пригласить друга», карточка «Мой сетап».",
-    "date":  "2026-12-07T18:35:28Z",
+    "sha256":  "2D6A1DBB65D353293B9F8F8D7015E3CF5E4A1775DB8E26764A900BC71CF27C28",
+    "size":  79708598,
+    "notes":  "Боковые кнопки мыши 4 и 5 теперь можно назначить на любую клавишу (Утилиты → Горячие клавиши). Side mouse buttons 4 and 5 can now press any key in Roblox.",
+    "date":  "2026-12-08T07:43:44Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
