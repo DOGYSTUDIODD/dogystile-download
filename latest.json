@@ -1,9 +1,9 @@
 {
-    "version":  "1.26.0",
+    "version":  "1.27.0",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "2D6A1DBB65D353293B9F8F8D7015E3CF5E4A1775DB8E26764A900BC71CF27C28",
-    "size":  79708598,
-    "notes":  "Боковые кнопки мыши 4 и 5 теперь можно назначить на любую клавишу (Утилиты → Горячие клавиши). Side mouse buttons 4 and 5 can now press any key in Roblox.",
-    "date":  "2026-12-08T07:43:44Z",
+    "sha256":  "5F9F67F7F65084FB919D73EADE36A393937A150AA67285B0137B120677BF61BE",
+    "size":  80232309,
+    "notes":  "Новая вкладка DOGY FALLEN: калькулятор рейда, крафта, шреддера и фарма для Fallen Survival",
+    "date":  "2026-12-09T16:45:31Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
