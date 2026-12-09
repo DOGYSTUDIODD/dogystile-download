@@ -1,9 +1,9 @@
 {
-    "version":  "1.27.1",
+    "version":  "1.27.2",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "2DFC813C59627F3D4708F4428642A1FF68EE5C11719DE8911C3647E20F5D0707",
-    "size":  80231877,
-    "notes":  "DOGY FALLEN: своё число в крафте и шреддере. Убрана вкладка «Друзья» и ошибка 429 со статусами друзей",
-    "date":  "2026-12-09T17:06:25Z",
+    "sha256":  "4B332467DD6D80BF63010256DC7B851005EEFA8A5C1289EE8772E0D835C12F2F",
+    "size":  80262181,
+    "notes":  "DOGY FALLEN: калькулятор рейда, крафта, шреддера, фарма и печей для Fallen Survival. Убрана вкладка «Друзья» и ошибка 429",
+    "date":  "2026-12-09T17:44:28Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
