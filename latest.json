@@ -1,9 +1,9 @@
 {
-    "version":  "1.28.0",
+    "version":  "1.28.1",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "49A7F962F2D2AB4FFC9F4E3C6F50ECC72EEC202088596987C02D2B953396DCFB",
-    "size":  80289246,
-    "notes":  "Гамма экрана для тёмных игр (Ctrl+Alt+G, сила на вкладке Оверлей). DOGY FALLEN: песочница с футпринтом баз и 3D",
-    "date":  "2026-12-12T10:55:23Z",
+    "sha256":  "E0A86DB46BF8CD9DB0E0FAFB63A7A2FDB588CF4EEAB4C938080721C53C0C9710",
+    "size":  80294522,
+    "notes":  "DOGY FALLEN: песочница на английском, кнопки «Удалить все» в песочнице и для FastFlags. Дописан английский перевод",
+    "date":  "2026-12-12T11:08:29Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
