@@ -1,9 +1,9 @@
 {
-    "version":  "1.28.1",
+    "version":  "1.29.0",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "E0A86DB46BF8CD9DB0E0FAFB63A7A2FDB588CF4EEAB4C938080721C53C0C9710",
-    "size":  80294522,
-    "notes":  "DOGY FALLEN: песочница на английском, кнопки «Удалить все» в песочнице и для FastFlags. Дописан английский перевод",
-    "date":  "2026-12-12T11:08:29Z",
+    "sha256":  "42EAA141842996B5A1E2DCF3430E37060EE15364A8EECC85E96443A6F28BA4C4",
+    "size":  83712264,
+    "notes":  "Живые фоны окна, плавные переходы и анимации, FPS Detective (ищет причину просадок FPS), плавный зум колесом с выбором клавиши, карточка сохранённого клипа. Боковые кнопки мыши можно назначать на любые горячие клавиши, кнопки 4 и 5 поменяны местами. Анимации сами встают на паузу, пока идёт Roblox",
+    "date":  "2026-12-14T08:41:18Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
