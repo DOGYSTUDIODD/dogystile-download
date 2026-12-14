@@ -1,9 +1,9 @@
 {
-    "version":  "1.29.0",
+    "version":  "1.29.1",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "42EAA141842996B5A1E2DCF3430E37060EE15364A8EECC85E96443A6F28BA4C4",
-    "size":  83712264,
-    "notes":  "Живые фоны окна, плавные переходы и анимации, FPS Detective (ищет причину просадок FPS), плавный зум колесом с выбором клавиши, карточка сохранённого клипа. Боковые кнопки мыши можно назначать на любые горячие клавиши, кнопки 4 и 5 поменяны местами. Анимации сами встают на паузу, пока идёт Roblox",
-    "date":  "2026-12-14T08:41:18Z",
+    "sha256":  "2B55D2126855155A08AB49E41EBBCE493592AED5970B025DFF5F644472A3AC48",
+    "size":  83747268,
+    "notes":  "Новое меню: вкладки собраны в группы. Импорт и экспорт настроек. Исправления.",
+    "date":  "2026-12-14T09:51:31Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
