@@ -1,0 +1,60 @@
+name: DOGYSTILE Windows x64 verification
+on:
+  push:
+    branches: [verify-rust-beta-1]
+    paths: ['.github/workflows/check-zip.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - name: Verify the public release package
+        id: package
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $url = 'https://github.com/DOGYSTUDIODD/dogystile-download/releases/download/v2.0.0-beta.1/DOGYSTILE-2.0.0-beta.1-Windows-x64.zip'
+          curl.exe -fsSL --retry 3 --max-time 120 $url -o package.zip
+          if ($LASTEXITCODE -ne 0) { throw 'Download failed' }
+          if ((Get-FileHash package.zip).Hash -ne '1b99d816aa1342dd8bca6220946e61dee83dcdba237ba4513ee6d790f9b31374') { throw 'ZIP hash mismatch' }
+          Expand-Archive package.zip app
+          $full = 'app/Compatibility/DOGYSTILE.exe'
+          if ((Get-FileHash $full).Hash -ne 'eb7f0599dc1223ab6d8199682559916a06aa7ebc1585c9a7661e79a5b435a1fc') { throw 'Full client mismatch' }
+          if ((Get-Item $full).VersionInfo.ProductVersion -ne '1.29.3') { throw 'Wrong version' }
+          'ZIP and original client verified.'
+      - name: Check WebView2, navigation, memory and tray restore
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $proc = Start-Process ./app/DOGYSTILE-Rust.exe -ArgumentList '--self-test' -PassThru
+          if (!$proc.WaitForExit(75000)) { $proc.Kill(); throw 'Timeout' }
+          if ($proc.ExitCode -ne 0) { throw "Process returned $($proc.ExitCode)" }
+          $info = Get-Content -Raw (Join-Path $env:TEMP "DOGYSTILE-test-$($proc.Id).json") | ConvertFrom-Json
+          $info | ConvertTo-Json | Write-Output
+          if (!$info.bundled -or !$info.reopened -or !$info.menu.count -or !$info.tray.count -or $info.version -ne '2.0.0-beta.1') { throw 'Incomplete diagnostics' }
+          "Menu $([math]::Round($info.menu.mb,1)) MiB, tray $([math]::Round($info.tray.mb,1)) MiB" >> $env:GITHUB_STEP_SUMMARY
+      - name: Check original client startup without a key
+        if: always() && steps.package.outcome == 'success'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $path = (Resolve-Path ./app/Compatibility/DOGYSTILE.exe).Path
+          if ((Get-FileHash $path).Hash -ne 'eb7f0599dc1223ab6d8199682559916a06aa7ebc1585c9a7661e79a5b435a1fc') { throw 'Client mismatch' }
+          $proc = Start-Process $path -PassThru -WorkingDirectory (Split-Path $path)
+          try {
+            for ($n=0; $n -lt 45; $n++) {
+              Start-Sleep 1
+              $proc.Refresh()
+              if ($proc.HasExited) { throw "Client exited $($proc.ExitCode)" }
+              if ($proc.MainWindowTitle -eq 'DOGYSTILE' -and $proc.Responding -and (Get-CimInstance Win32_Process -Filter "ParentProcessId = $($proc.Id) AND Name = 'msedgewebview2.exe'")) {
+                'Original window and WebView2 running.'
+                Start-Sleep 4
+                $proc.Refresh()
+                if (!$proc.HasExited -and $proc.Responding) { exit 0 }
+              }
+            }
+            throw 'Full client did not initialize'
+          } finally {
+            if (!$proc.HasExited) { $proc.Kill() }
+          }
