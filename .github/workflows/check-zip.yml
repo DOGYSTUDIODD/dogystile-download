@@ -87,7 +87,17 @@ jobs:
               foreach ($button in $items) {
                 if ($button.Current.Name.Trim() -eq $name -and $button.Current.IsEnabled) {
                   Write-Host "Invoking $name"
-                  $button.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
+                  $action = $null
+                  if ($button.TryGetCurrentPattern([Windows.Automation.InvokePattern]::Pattern, [ref]$action)) {
+                    $action.Invoke()
+                  } elseif ($button.TryGetCurrentPattern([Windows.Automation.TogglePattern]::Pattern, [ref]$action)) {
+                    $action.Toggle()
+                  } elseif ($button.TryGetCurrentPattern([Windows.Automation.SelectionItemPattern]::Pattern, [ref]$action)) {
+                    $action.Select()
+                  } else {
+                    $button.GetSupportedPatterns() | ForEach-Object { Write-Host $_.ProgrammaticName }
+                    throw "Unsupported action for $name"
+                  }
                   return
                 }
               }
