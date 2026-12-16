@@ -59,8 +59,10 @@ jobs:
             if (!$proc.HasExited) { $proc.Kill() }
           }
       - name: Exercise distance, rollback and handoff through the Windows UI
-        shell: powershell
+        shell: pwsh
         run: |
+          # Windows PowerShell requires a BOM for UTF-8 button labels.
+          @'
           $ErrorActionPreference = 'Stop'
           Add-Type -AssemblyName UIAutomationClient,UIAutomationTypes
           $env:WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS = '--force-renderer-accessibility'
@@ -122,3 +124,6 @@ jobs:
             if (!$rust.HasExited) { $rust.Kill() }
             if ($full -and !$full.HasExited) { $full.Kill() }
           }
+          '@ | Set-Content -Encoding utf8BOM -Path ./check-ui.ps1
+          powershell.exe -NoProfile -NonInteractive -File ./check-ui.ps1
+          exit $LASTEXITCODE
