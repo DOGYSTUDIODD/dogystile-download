@@ -58,3 +58,67 @@ jobs:
           } finally {
             if (!$proc.HasExited) { $proc.Kill() }
           }
+      - name: Exercise distance, rollback and handoff through the Windows UI
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Add-Type -AssemblyName UIAutomationClient,UIAutomationTypes
+          $env:WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS = '--force-renderer-accessibility'
+          $root = Join-Path $env:LOCALAPPDATA 'Roblox\Versions'
+          if (Test-Path $root) { throw 'Expected a clean runner' }
+          $fixture = Join-Path $root 'version-ui-test'
+          $config = Join-Path $fixture 'ClientSettings\ClientAppSettings.json'
+          New-Item -ItemType Directory -Path (Split-Path $config) -Force | Out-Null
+          New-Item -ItemType File -Path (Join-Path $fixture 'RobloxPlayerBeta.exe') | Out-Null
+          [IO.File]::WriteAllText($config,'{"KeepThis": 25}')
+          $before = (Get-FileHash $config).Hash
+          $rust = Start-Process ./app/DOGYSTILE-Rust.exe -PassThru
+          $buttons = New-Object System.Windows.Automation.PropertyCondition([Windows.Automation.AutomationElement]::ControlTypeProperty,[Windows.Automation.ControlType]::Button)
+          function Invoke-DogyButton([string]$name) {
+            for ($n=0; $n -lt 50; $n++) {
+              Start-Sleep -Milliseconds 250
+              $rust.Refresh()
+              if ($rust.HasExited) { throw 'Unexpected exit' }
+              if (!$rust.MainWindowHandle.ToInt64()) { continue }
+              $win = [Windows.Automation.AutomationElement]::FromHandle($rust.MainWindowHandle)
+              $items = $win.FindAll([Windows.Automation.TreeScope]::Descendants,$buttons)
+              foreach ($button in $items) {
+                if ($button.Current.Name.Trim() -eq $name -and $button.Current.IsEnabled) {
+                  Write-Host "Invoking $name"
+                  $button.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
+                  return
+                }
+              }
+            }
+            foreach ($item in $items) { Write-Host $item.Current.Name }
+            throw "Missing button $name"
+          }
+          try {
+            Invoke-DogyButton 'Максимум'
+            for ($i=0; $i -lt 30 -and !(Test-Path "$config.rust-before"); $i++) { Start-Sleep -Milliseconds 200 }
+            Invoke-DogyButton 'Настройки'
+            $flags = Get-Content -Raw $config | ConvertFrom-Json
+            if ($flags.KeepThis -ne 25 -or $flags.DFIntDebugFRMQualityLevelOverride -ne 21 -or (Get-FileHash "$config.rust-before").Hash -ne $before) { throw 'Backup or distance check failed' }
+            Invoke-DogyButton 'Откатить FastFlags'
+            Invoke-DogyButton 'Восстановить исходный файл'
+            for ($i=0; $i -lt 30 -and (Test-Path "$config.rust-before"); $i++) { Start-Sleep -Milliseconds 200 }
+            if ((Get-FileHash $config).Hash -ne $before) { throw 'Restore is not byte-exact' }
+            'Distance and byte-exact rollback passed.'
+            Invoke-DogyButton 'Главная'
+            Invoke-DogyButton 'У меня есть ключ'
+            Invoke-DogyButton 'Перейти в 1.29.3'
+            if (!$rust.WaitForExit(20000) -or $rust.ExitCode -ne 0) { throw 'Rust did not exit cleanly' }
+            $expected = (Resolve-Path ./app/Compatibility/DOGYSTILE.exe).Path
+            for ($i=0; $i -lt 30; $i++) {
+              Start-Sleep 1
+              $full = Get-Process -Name DOGYSTILE -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $expected } | Select-Object -First 1
+              if ($full -and $full.MainWindowTitle -eq 'DOGYSTILE' -and $full.Responding -and (Get-CimInstance Win32_Process -Filter "ParentProcessId = $($full.Id) AND Name = 'msedgewebview2.exe'")) {
+                'Handoff passed. Rust exited and the expected 1.29.3 window is responding.'
+                exit 0
+              }
+            }
+            throw 'Full client not found after handoff'
+          } finally {
+            if (!$rust.HasExited) { $rust.Kill() }
+            if ($full -and !$full.HasExited) { $full.Kill() }
+          }
