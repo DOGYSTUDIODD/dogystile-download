@@ -1,9 +1,9 @@
 {
-  "version": "1.29.2",
-  "url": "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-  "sha256": "A031910870E733E44CF0129CFEA58B091134EFAEC7996E1957139FDDDCD3F431",
-  "size": 83465302,
-  "notes": "Исправлена ошибка FPS Detective при обновлении статуса и сравнении замеров производительности.",
-  "date": "2026-12-15T09:46:51Z",
-  "setup": "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
+    "version":  "1.29.3",
+    "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
+    "sha256":  "EB7F0599DC1223AB6D8199682559916A06AA7EBC1585C9A7661E79A5B435A1FC",
+    "size":  83477825,
+    "notes":  "Оптимизация фоновой работы. Песочница выгружается при выходе, сворачивании и Alt+Tab. При возвращении восстанавливаются проект, камера и история. Галерея подключает только видимые клипы, одинаковые кадры экономят память. Добавили настройку дальности прорисовки и исправили восстановление FastFlags после обновления Roblox.",
+    "date":  "2026-12-15T19:03:06Z",
+    "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
