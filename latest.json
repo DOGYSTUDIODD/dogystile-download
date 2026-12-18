@@ -1,9 +1,9 @@
 {
-    "version":  "1.29.3",
-    "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
-    "sha256":  "EB7F0599DC1223AB6D8199682559916A06AA7EBC1585C9A7661E79A5B435A1FC",
-    "size":  83477825,
-    "notes":  "Оптимизация фоновой работы. Песочница выгружается при выходе, сворачивании и Alt+Tab. При возвращении восстанавливаются проект, камера и история. Галерея подключает только видимые клипы, одинаковые кадры экономят память. Добавили настройку дальности прорисовки и исправили восстановление FastFlags после обновления Roblox.",
-    "date":  "2026-12-15T19:03:06Z",
-    "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
+  "version": "1.29.4",
+  "url": "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE.exe",
+  "sha256": "E4EFC9E53E82B91C6290A2E02AE989945CDEAA892ADE898516AB00B3D6A511EE",
+  "size": 83480649,
+  "notes": "Исправили ложные сообщения о вылете при обновлении Roblox и отключение модов из-за них. Вернуть моды можно прямо в настройках шрифта. Добавили ползунок качества графики и дальности прорисовки, восстановление FastFlags после обновления и снизили нагрузку в фоне.",
+  "date": "2026-12-18T09:07:01Z",
+  "setup": "https://raw.githubusercontent.com/DOGYSTUDIODD/dogystile-download/main/DOGYSTILE-Setup.exe"
 }
